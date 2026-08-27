@@ -1,0 +1,17 @@
+{
+  "name": "30-seconds-of-code",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "docs-server",
+      "command": "python3 -m http.server 8080 --directory docs",
+      "description": "Serves the generated documentation site (docs/) at http://localhost:8080. Regenerate it with `npm run webber` after changing snippets."
+    }
+  ],
+  "ports": [
+    {
+      "name": "docs site",
+      "port": 8080
+    }
+  ]
+}
