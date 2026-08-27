@@ -5,7 +5,7 @@
     "fs-extra": "^4.0.2",
     "html-minifier": "^3.5.7",
     "markdown-it": "^8.4.0",
-    "node-sass": "^4.7.2",
+    "sass": "^1.77.0",
     "prettier": "^1.9.2",
     "rollup": "^0.53.2",
     "rollup-plugin-babel": "^3.0.3",
