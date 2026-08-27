@@ -28,7 +28,7 @@ if(isTravisCI() && /^Travis build: \d+/g.test(process.env['TRAVIS_COMMIT_MESSAGE
   process.exit(0);
 }
 // Compile the mini.css framework and custom CSS styles, using `node-sass`.
-const sass = require('node-sass');
+const sass = require('sass');
 sass.render(
   {
     file: path.join('docs', 'mini', 'flavor.scss'),
